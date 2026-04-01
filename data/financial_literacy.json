@@ -1,0 +1,88 @@
+{
+  "concepts": [
+    {
+      "id": "budgeting_basics",
+      "title": "Budgeting Basics",
+      "age_group": "8-17",
+      "content": "A budget is a plan for your money. It helps you decide how much to spend, save, and share. The 50/30/20 rule is a simple way to start: 50% for needs (things you must have), 30% for wants (things you'd like), and 20% for savings. When you get your allowance, try splitting it into these three buckets before spending anything.",
+      "keywords": ["budget", "spending plan", "allowance", "split", "needs", "wants"]
+    },
+    {
+      "id": "compound_growth",
+      "title": "The Magic of Compound Growth",
+      "age_group": "11-17",
+      "content": "Compound growth means your money earns money on top of money it already earned. If you save $10 a week and earn 5% interest, after one year you'd have about $530. But after 5 years, you'd have over $3,000 — not just because you saved more, but because your earnings started earning too. Starting early is your superpower.",
+      "keywords": ["compound", "interest", "growth", "saving", "investing", "time"]
+    },
+    {
+      "id": "needs_vs_wants",
+      "title": "Needs vs Wants",
+      "age_group": "8-14",
+      "content": "A need is something you can't do without — like food, clothing, and school supplies. A want is something nice to have but not essential — like a new video game or eating out. The trick is to cover your needs first, then decide which wants matter most to you. Not every want is worth spending on right away.",
+      "keywords": ["needs", "wants", "prioritize", "essential", "spending"]
+    },
+    {
+      "id": "impulse_spending",
+      "title": "The 24-Hour Rule for Impulse Buys",
+      "age_group": "10-17",
+      "content": "Ever bought something and regretted it the next day? That's impulse spending. Try the 24-hour rule: when you want to buy something that's not planned, wait 24 hours. If you still want it the next day, it might be worth it. Most of the time, the urge passes. This one trick can save you hundreds of dollars a year.",
+      "keywords": ["impulse", "buying", "regret", "wait", "patience", "trick"]
+    },
+    {
+      "id": "savings_goals",
+      "title": "Setting Savings Goals",
+      "age_group": "8-17",
+      "content": "A savings goal gives your money a purpose. Instead of just 'saving money,' try saving FOR something specific — a new game, a bike, concert tickets. Break big goals into weekly targets. If you want something that costs $200 and you save $15 a week, you'll have it in about 14 weeks. Watching your progress bar fill up is one of the best feelings.",
+      "keywords": ["savings", "goal", "target", "weekly", "progress", "motivation"]
+    },
+    {
+      "id": "earning_money",
+      "title": "Ways Kids Can Earn Extra Money",
+      "age_group": "10-17",
+      "content": "Your allowance is a great start, but earning extra money teaches you that money comes from effort. Ideas include: extra chores around the house, helping neighbors with yard work, pet sitting, selling handmade crafts, tutoring younger kids, or starting a small service like car washing. The money you earn yourself often feels more valuable than money you're given.",
+      "keywords": ["earn", "extra money", "chores", "work", "hustle", "income"]
+    },
+    {
+      "id": "spending_tracking",
+      "title": "Why Tracking Spending Matters",
+      "age_group": "10-17",
+      "content": "Most people have no idea where their money actually goes. Tracking every purchase for just one week can be eye-opening. You might discover you spend $30 a week on snacks without realizing it. Knowledge is power — once you see the patterns, you can decide if that's really how you want to use your money.",
+      "keywords": ["tracking", "spending", "awareness", "patterns", "habits"]
+    },
+    {
+      "id": "investing_intro",
+      "title": "What Is Investing?",
+      "age_group": "11-17",
+      "content": "Investing means putting your money into something that can grow over time — like buying a small piece of a company (a stock). When the company does well, your piece becomes worth more. Investing isn't gambling — it's about researching, being patient, and thinking long-term. Even $1 invested today could be worth much more in 10 years.",
+      "keywords": ["investing", "stocks", "growth", "long-term", "companies"]
+    },
+    {
+      "id": "opportunity_cost",
+      "title": "Opportunity Cost: What You Give Up",
+      "age_group": "11-17",
+      "content": "Every time you spend money on one thing, you're choosing NOT to spend it on something else. That's called opportunity cost. If you spend $15 on fast food, that's $15 you can't put toward your savings goal. It doesn't mean you should never eat out — it means being aware of the trade-off so you can make choices you're happy with.",
+      "keywords": ["opportunity cost", "trade-off", "choices", "decision", "alternatives"]
+    },
+    {
+      "id": "emergency_fund",
+      "title": "Your First Emergency Fund",
+      "age_group": "13-17",
+      "content": "Life throws surprises — your phone breaks, you need a last-minute gift, or you find something amazing on sale. An emergency fund is money set aside for the unexpected. Even $50-$100 saved separately gives you a safety net. The rule of thumb is to keep 3-6 months of expenses saved, but as a teen, start with whatever feels comfortable.",
+      "keywords": ["emergency", "fund", "unexpected", "safety net", "backup"]
+    },
+    {
+      "id": "subscription_awareness",
+      "title": "The Subscription Trap",
+      "age_group": "12-17",
+      "content": "Subscriptions feel small — $5 here, $10 there. But they add up fast. If you have 4 subscriptions at $10 each, that's $480 a year. Ask yourself: am I actually using this every month? Could I share a family plan? Is there a free alternative? Audit your subscriptions every few months and cancel anything you haven't used in 30 days.",
+      "keywords": ["subscription", "recurring", "monthly", "cancel", "audit", "streaming"]
+    },
+    {
+      "id": "giving_back",
+      "title": "The Power of Giving",
+      "age_group": "8-17",
+      "content": "Setting aside even a small amount for giving — whether to a charity, a friend's fundraiser, or a cause you care about — builds a healthy relationship with money. It reminds you that money is a tool, not just for getting stuff, but for making a difference. Many successful people credit early giving habits as a key to their financial mindset.",
+      "keywords": ["giving", "charity", "donate", "generosity", "purpose"]
+    }
+  ]
+}
